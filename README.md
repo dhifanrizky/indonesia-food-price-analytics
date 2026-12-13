@@ -1,8 +1,5 @@
 # indonesia-food-price-analytics
 
-
-# Indonesia Food Price Analytics
-
 **When do chili, shallot, garlic, and rice prices spike, and when should bulk buyers lock in stock?**
 
 A data analytics project investigating food price volatility, holiday-related price movements, and regional price differences across Indonesia to support better purchasing decisions for bulk buyers.
